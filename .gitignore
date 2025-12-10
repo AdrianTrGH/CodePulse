@@ -1,0 +1,17 @@
+# Project planning files
+plan.md
+
+# Build results
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Temporary files
+*.tmp
+*.log
